@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/*.log
+logs/emergency_history.csv
+reports/train_log.txt
+reports/oof_*.csv
+.vscode/*.log
+contacts.json
